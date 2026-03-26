@@ -61,7 +61,7 @@ This dashboard makes these phenomena **visible and interactive** through 9 speci
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/quant-finance-simulation.git
+git clone https://github.com/azevedotau-ai/quant-finance-simulation.git
 cd quant-finance-simulation
 
 # Install dependencies
