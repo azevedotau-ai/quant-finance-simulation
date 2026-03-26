@@ -7,7 +7,7 @@
 
 <br/>
 
-<h1 align="center">⚛ Quantum Finance Simulation</h1>
+<h1 align="center">⚛ Quant Finance Simulation</h1>
 
 <p align="center">
   <strong>Interactive Cinematic Dashboard for Probabilistic Market Visualization</strong>
@@ -33,11 +33,11 @@
 
 ## 📋 Overview
 
-**Quantum Finance** is a Streamlit-powered interactive dashboard that reimagines financial market analysis through the lens of quantum mechanics and statistical physics. Instead of treating price as a deterministic trajectory, the system models market dynamics as a **probabilistic state** evolving through time — incorporating uncertainty, regime behavior, scenario superposition, and wavefunction collapse.
+**Quant Finance Simulation** is a Streamlit-powered interactive dashboard that reimagines financial market analysis through the lens of quantitative mechanics and statistical physics. Instead of treating price as a deterministic trajectory, the system models market dynamics as a **probabilistic state** evolving through time — incorporating uncertainty, regime behavior, scenario superposition, and wavefunction collapse.
 
 The project serves as both a **visualization tool** and a **conceptual bridge** between quantitative finance and modern physics frameworks, including non-extensive entropy, stochastic processes with jump diffusion, and dynamical systems theory.
 
-### Why Quantum Finance?
+### Why Quant Finance?
 
 Traditional financial models assume well-behaved Gaussian distributions and deterministic forecasting. Real markets exhibit:
 
@@ -61,8 +61,8 @@ This dashboard makes these phenomena **visible and interactive** through 9 speci
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/quantum-finance.git
-cd quantum-finance
+git clone https://github.com/your-username/quant-finance-simulation.git
+cd quant-finance-simulation
 
 # Install dependencies
 pip install -r requirements.txt
@@ -101,7 +101,7 @@ The dashboard contains **2 main charts** and **7 deep analysis tabs**, totaling 
 | `PHASE SPACE`    | Phase Space Trajectory                  | Price × Return scatter plot with regime-colored markers. Exposes attractor structures, limit cycles, and chaotic transitions in the market's dynamical system.                                                           |
 | `REGIME·ENTROPY` | Regime Detection + Entropy + Volatility | Triple-panel showing normalized regime score, Shannon entropy of the density, and rolling realized volatility — all key indicators of phase transitions.                                                                 |
 | `MOMENTS`        | Higher-Order Moments                    | Rolling skewness (asymmetry) and excess kurtosis (tail fatness) with a 20-step window, tracking non-Gaussian behavior in real time.                                                                                      |
-| `CORRELATIONS`   | Cross-Correlation Matrix                | 6×6 annotated heatmap for a simulated multi-asset quantum portfolio (QF-Alpha through QF-Sigma) with diverging red–green colorscale.                                                                                     |
+| `CORRELATIONS`   | Cross-Correlation Matrix                | 6×6 annotated heatmap for a simulated multi-asset quant portfolio (QF-Alpha through QF-Sigma) with diverging red–green colorscale.                                                                                       |
 | `VOL SURFACE`    | Implied Volatility Surface              | Interactive 3D surface σ(t, K) with volatility smile structure, term-structure curvature, and projected contour lines. Rotatable in-browser.                                                                             |
 
 ### Real-Time Metrics (7 KPI Cards)
@@ -122,11 +122,11 @@ The top metric bar displays seven live indicators:
 
 ## 🔬 Theoretical Framework
 
-The dashboard is structured around three conceptual phases, inspired by quantum measurement theory:
+The dashboard is structured around three conceptual phases, inspired by quant measurement theory:
 
 ### Phase 1 — Market Reading (Observation)
 
-The market is observed as a continuous probability distribution evolving through time. Instead of a single price line, the system tracks a full **density function** Ψ(price, t), analogous to a quantum state. The uncertainty band represents the regime-dependent spread of this distribution.
+The market is observed as a continuous probability distribution evolving through time. Instead of a single price line, the system tracks a full **density function** Ψ(price, t), analogous to a quantitative state. The uncertainty band represents the regime-dependent spread of this distribution.
 
 ```
 Ψ(p, t) = (1 / σ(t)√2π) · exp(−(p − μ(t))² / 2σ(t)²)
@@ -138,7 +138,7 @@ where `σ(t)` is a time-varying volatility function derived from the jump-diffus
 
 Multiple future trajectories coexist simultaneously — a **bull**, **neutral**, and **bear** scenario — representing the superposition of possible market states. The Monte Carlo fan (up to 500 paths) fills in the continuous probability cone between these discrete branches.
 
-This phase visualizes the core quantum insight: **before observation (measurement), all states exist simultaneously**.
+This phase visualizes the core quantitative insight: **before observation (measurement), all states exist simultaneously**.
 
 ### Phase 3 — Collapse (Realization)
 
@@ -193,14 +193,14 @@ For each of N paths (default 200):
 W(x, p) = Σᵢ G(x; x₀ᵢ, σₓ) × G(p; p₀ᵢ, σₚ) − 0.15·sin(8x)·sin(6p)·exp(−0.3(x² + p²))
 ```
 
-The interference term creates non-classical negative regions visible as dark fringes in the heatmap — analogous to quantum decoherence patterns.
+The interference term creates non-classical negative regions visible as dark fringes in the heatmap — analogous to quant decoherence patterns.
 
 ---
 
 ## 🏗 Architecture
 
 ```
-quantum-finance/
+quant-finance-simulation/
 ├── app.py                    # Full application (~1060 lines)
 ├── requirements.txt          # Python dependencies
 ├── README.md                 # This file
@@ -360,8 +360,8 @@ CMD ["streamlit", "run", "app.py", \
 ```
 
 ```bash
-docker build -t quantum-finance .
-docker run -p 8501:8501 quantum-finance
+docker build -t quant-finance-simulation .
+docker run -p 8501:8501 quant-finance-simulation
 ```
 
 ### Heroku
@@ -373,7 +373,7 @@ web: streamlit run app.py --server.port=$PORT --server.address=0.0.0.0 --server.
 ```
 
 ```bash
-heroku create quantum-finance-app
+heroku create quant-finance-app
 git push heroku main
 ```
 
@@ -386,7 +386,7 @@ git push heroku main
 - [ ] GARCH(1,1) volatility model replacing synthetic uncertainty
 - [ ] Heston stochastic volatility for the Monte Carlo engine
 - [ ] Multi-asset correlated jump-diffusion across N instruments
-- [ ] Black-Scholes + quantum corrections from Wigner function
+- [ ] Black-Scholes + quant corrections from Wigner function
 - [ ] One-click cinematic PDF report export
 - [ ] WebSocket streaming for real-time price feeds with live animation
 - [ ] GPU-accelerated Monte Carlo via CuPy / JAX backend
@@ -427,9 +427,9 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 - Bouchaud, J.P. & Potters, M. — _Theory of Financial Risk and Derivative Pricing_ (Cambridge University Press, 2003)
 - Tsallis, C. — _Introduction to Nonextensive Statistical Mechanics: Approaching a Complex World_ (Springer, 2009)
 
-**Quantum Mechanics & Phase Space**
+**Quant Mechanics & Phase Space**
 
-- Wigner, E.P. — _On the Quantum Correction For Thermodynamic Equilibrium_ (Physical Review, 1932)
+- Wigner, E.P. — _On the Quant Correction For Thermodynamic Equilibrium_ (Physical Review, 1932)
 - Hillery, M. et al. — _Distribution Functions in Physics: Fundamentals_ (Physics Reports, 1984)
 
 **Stochastic Finance**
@@ -445,5 +445,5 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 </p>
 
 <p align="center">
-  <sub>⚛ <em>"Markets are not deterministic. They are quantum."</em></sub>
+  <sub>⚛ <em>"Markets are not deterministic. They are quant."</em></sub>
 </p>
